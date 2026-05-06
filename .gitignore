@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+*.swo
+*~
+.env
+mykey.py
+mykey*.py
